@@ -60,7 +60,7 @@ nav_order: 3
 
 - **Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems.**<br>
   <span class="me">Sanghak Oh</span>.<br>
-  <span class="venue">AAAI '27</span> The 41st AAAI Conference on Artificial Intelligence (AI Alignment Track)<br>
+  <span class="venue">AAAI '27</span> The 41st AAAI Conference on Artificial Intelligence [AI Alignment Track]<br>
   <a class="pdf-btn" href="#">PDF</a>
 
 ### 2026
