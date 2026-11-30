@@ -56,6 +56,13 @@ nav_order: 3
 
 \* equal contributions
 
+### 2027
+
+- **Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems.**<br>
+  <span class="me">Sanghak Oh</span>.<br>
+  <span class="venue">AAAI '27</span> The 41st AAAI Conference on Artificial Intelligence (AI Alignment Track)<br>
+  <a class="pdf-btn" href="#">PDF</a>
+
 ### 2026
 
 - **How Developers Respond to Insecure AI Code Suggestions under Poisoning Attacks: An Empirical Study of Interface-Level Countermeasures.**<br>
