@@ -58,6 +58,11 @@ nav_order: 3
 
 ### 2027
 
+- **Stopping Is Not Refusing: How Users Follow ClickFix Instructions Across the Browser–OS Boundary.**<br>
+  Jiwon Han, Jungmin Lee, Jiyoun So, <span class="me">Sanghak Oh</span>, and Yeonjoon Lee.<br>
+  <span class="venue">CHI '27</span> The 45th ACM SIGCHI Conference on Human Factors in Computing Systems<br>
+  <a class="pdf-btn" href="#">PDF</a>
+
 - **Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems.**<br>
   <span class="me">Sanghak Oh</span>.<br>
   <span class="venue">AAAI '27</span> The 41st AAAI Conference on Artificial Intelligence [AI Alignment Track]<br>
