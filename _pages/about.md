@@ -103,6 +103,7 @@ nav_order: 1
 </div>
 
 ## News
+- <span class="news-date">2026/12:</span>"Stopping Is Not Refusing: How Users Follow ClickFix Instructions Across the Browser–OS Boundary" is accepted to CHI 2027.
 - <span class="news-date">2026/12:</span>"Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems" is accepted to AAAI 2027.
 - <span class="news-date">2026/09:</span>"How Developers Respond to Insecure AI Code Suggestions under Poisoning Attacks" is accepted at IEEE TSE.
 - <span class="news-date">2026/08:</span>Serving on the Program Committees of NDSS 2027 and ICDM 2027.
